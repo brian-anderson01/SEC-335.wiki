@@ -1,4 +1,4 @@
-## Host discovery
+## Automated Host discovery
 
 Hosts can be discovered a number of ways. A popular command for this is simply pinging. Pinging a subnet can be executed with a simple line of bash \
 ``for i in $(seq 1 50); do ping -c1 10.0.5.$i &> /dev/null && echo 10.0.5.$i >> /home/champuser/Desktop/restults.txt; done`` \
