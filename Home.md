@@ -1,3 +1,5 @@
 ### Welcome Brian's SEC-335 wiki, pages can be accessed from the sidebar or from the links below!
 
 * [Week 1 Tech Journal](https://github.com/brian-anderson01/SEC-335/wiki/Week-1-Tech-Journal)
+
+* [Week 2 Tech Journal](https://github.com/brian-anderson01/SEC-335/wiki/Week-2-Tech-Journal)
