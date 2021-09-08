@@ -5,4 +5,4 @@ Ping scan using fping and appropriate variables to output results as needed. Cha
 ``fping -g 10.0.5.2 10.0.5.50 -a -q >> /home/user/Desktop/fpingrestults.txt``
 
 Another ping scan using nmap. Change IP and output path then run:\
-``nmap -sn 10.0.5.2-50 -oG - | awk '/Up$/{print $2}' >> /home/champuser/Desktop/nmaprestults.txt``
+``nmap -sn 10.0.5.2-50 -oG - | awk '/Up$/{print $2}' >> /home/user/Desktop/nmaprestults.txt``
