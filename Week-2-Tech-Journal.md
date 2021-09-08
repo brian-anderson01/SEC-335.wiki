@@ -13,3 +13,5 @@ The final automated scan we did was with nmap. This command does a ping scan and
 We then automated the scan to scan a range of hosts and output the ones that are up into a text file \
 ``nmap -sn 10.0.5.2-50 -oG - | awk '/Up$/{print $2}' >> /home/champuser/Desktop/nmaprestults.txt`` \
 This one line command launches an nmap ping scan without port scanning, scans ips 10.0.5.2 through 10.0.5.50. The -oG argument makes the output grepable. We then use awk to search the output for Up and print the argument before it with $2. That is then piped into a text file on the desktop.
+
+When using nmap, run commands as sudo. Running nmap as a nonelevated user can cause the output to be incorrect and could leave out valuable information
