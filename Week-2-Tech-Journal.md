@@ -1,3 +1,4 @@
+# Activity 2.1
 ## Automated Host discovery
 
 Hosts can be discovered a number of ways. A popular command for this is simply pinging. Pinging a subnet can be executed with a simple line of bash \
@@ -15,3 +16,19 @@ We then automated the scan to scan a range of hosts and output the ones that are
 This one line command launches an nmap ping scan without port scanning, scans ips 10.0.5.2 through 10.0.5.50. The -oG argument makes the output grepable. We then use awk to search the output for Up and print the argument before it with $2. That is then piped into a text file on the desktop.
 
 When using nmap, run commands as sudo. Running nmap as a nonelevated user can cause the output to be incorrect and could leave out valuable information
+
+# Lab 2.2
+
+* When running a Wireshark scan you can capture only one host by using the scan filter and then inputting `host x.x.x.x` Then begin the scan
+
+* Enable RDP on Windows via powershell (elevated) with the following commands:
+    * `Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -name "fDenyTSConnections" -value 0`
+    * `Enable-NetFirewallRule -DisplayGroup "Remote Desktop"`
+* Nmap command to scan for open RDP port: `sudo nmap x.x.x.x -p 3389`
+
+* Change power plan with PowerShell:
+    * `powercfg -list` Lists power settings and their IDs
+    * `powercfg /setactive idnumberfornewpoweroption`
+    * `powercfg -list` The new power plan should be set as active
+
+
