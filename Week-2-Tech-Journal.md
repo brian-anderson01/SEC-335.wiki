@@ -24,6 +24,7 @@ When using nmap, run commands as sudo. Running nmap as a nonelevated user can ca
 * Enable RDP on Windows via powershell (elevated) with the following commands:
     * `Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -name "fDenyTSConnections" -value 0`
     * `Enable-NetFirewallRule -DisplayGroup "Remote Desktop"`
+
 * Nmap command to scan for open RDP port: `sudo nmap x.x.x.x -p 3389`
 
 * Change power plan with PowerShell:
