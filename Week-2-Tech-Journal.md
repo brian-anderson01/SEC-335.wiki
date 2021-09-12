@@ -17,7 +17,7 @@ This one line command launches an nmap ping scan without port scanning, scans ip
 
 When using nmap, run commands as sudo. Running nmap as a nonelevated user can cause the output to be incorrect and could leave out valuable information
 
-Link to bash script that scans for open ports from a list of ports and hosts. Access source code [here](
+Link to bash script that scans for open ports from a list of ports and hosts. Access source code [here](https://github.com/brian-anderson01/SEC-335/blob/main/portscan.sh)
 
 # Lab 2.2
 
