@@ -1,0 +1,7 @@
+## Nmap flags and uses
+
+`-p xxxx` `-p xx-xx` -p is used to specify port numbers in a scan. This flag can be used with a single port, multiple ports with commas in between, or a range by using a hyphen.
+
+`-sV` -sV is used in a scan to probe open ports and determine the service running on the port as well as the version. This can be very useful when scanning open ports and looking for certain services.
+
+`-A` -A enables OS detection, version detection, script scanning and traceroute. This flag will give quite a bit of information about the host. Including hostname, domain name, open ports and their services, a traceroute to the target and more. Note that the OS detection is not the most accurate so beware of this.
