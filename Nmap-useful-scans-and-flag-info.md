@@ -9,4 +9,6 @@ Fill in the Xs with an IP address and then add flags after.
 
 `-A` -A enables OS detection, version detection, script scanning and traceroute. This flag will give quite a bit of information about the host. Including hostname, domain name, open ports and their services, a traceroute to the target and more. Note that the OS detection is not the most accurate so beware of this.
 
+`-Pn` This flag skips the host discovery step and scans assuming the host is already online.
+
 `-sU` This flag is used for a UDP scan. When scanning without this flag nmap will only use TCP.
