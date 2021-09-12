@@ -17,6 +17,8 @@ This one line command launches an nmap ping scan without port scanning, scans ip
 
 When using nmap, run commands as sudo. Running nmap as a nonelevated user can cause the output to be incorrect and could leave out valuable information
 
+Link to bash script that scans for open ports from a list of ports and hosts. Access source code [here](
+
 # Lab 2.2
 
 * When running a Wireshark scan you can capture only one host by using the scan filter and then inputting `host x.x.x.x` Then begin the scan
@@ -32,4 +34,4 @@ When using nmap, run commands as sudo. Running nmap as a nonelevated user can ca
     * `powercfg /setactive idnumberfornewpoweroption`
     * `powercfg -list` The new power plan should be set as active
 
-
+* See [this page](https://github.com/brian-anderson01/SEC-335/wiki/Nmap-useful-scans-and-flag-info) for Nmap scan and flag information
