@@ -1,6 +1,6 @@
 ## Nmap flags and uses
 
-Start an nmap scan with the following `sudo nmap xx.xx.xx.xx` \
+Start an nmap scan with the following `sudo nmap xx.xx.xx.xx` for a host range do `xx.xx.xx.xx-xx` \
 Fill in the Xs with an IP address and then add flags after.
 
 `-p xxxx` `-p xx-xx` -p is used to specify port numbers in a scan. This flag can be used with a single port, multiple ports with commas in between, or a range by using a hyphen.
