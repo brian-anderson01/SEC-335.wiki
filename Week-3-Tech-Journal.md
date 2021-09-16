@@ -6,4 +6,5 @@
 * `git add` to add files, then `git commit -m "message"` to commit.
 * Finally, `git push` to push changes to github
 
-* you can specify dns server when doing an nslookup by typing the target IP first then the server IP `nslookup x.x.x.x x.x.x.x`
+* you can specify dns server when doing an nslookup by typing the target IP first then the server IP 
+  * `nslookup x.x.x.x x.x.x.x`
