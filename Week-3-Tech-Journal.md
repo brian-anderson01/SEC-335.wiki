@@ -24,3 +24,10 @@
   * The zone transfer can be accomplished with the following command `dig axfr @nsztm1.digi.ninja zontransfer.me > zt.txt`
   * `cat zonetransfer.txt | grep -E "([0-9]{1,3}[\.]){3}[0-9]{1,3}" | awk {'print $1,$5'} | grep -v ";"`
   * This command uses grep to find lines with ipv4 addresses, then awk prints the first and fifth arguments, which are the dns name and IP address, then grep is used again with the -v argument to remove any semicolons.
+
+# Assignment 3.1
+* Created a powershell script similar to one of the bash scripts. This one runs an nslookup on every IP on a specified network using the DNS server that is provided by the user
+  * [Source code here](https://github.com/brian-anderson01/SEC-335/blob/main/code/week3/dns-resolver.ps1)
+
+# Assignment 3.2
+
