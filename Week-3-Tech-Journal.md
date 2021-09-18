@@ -26,7 +26,7 @@
   * This command uses grep to find lines with ipv4 addresses, then awk prints the first and fifth arguments, which are the dns name and IP address, then grep is used again with the -v argument to remove any semicolons.
 
 # Assignment 3.1
-* Created a powershell script similar to one of the bash scripts. This one runs an nslookup on every IP on a specified network using the DNS server that is provided by the user
+* Created a powershell script similar to one of the bash scripts. This one runs an nslookup on every IP on a specified network using the DNS server that is provided by the user. The script gets the reverse IP address and the hostname. The reverse address is converted to ipv4 forwards address in lines 9 and 10 then printed with the hostname in line 10. The `ForEach-Object` at the end of lines 5 and 6 removes the headers from the PowerShell output.
   * [Source code here](https://github.com/brian-anderson01/SEC-335/blob/main/code/week3/dns-resolver.ps1)
 
 # Assignment 3.2
