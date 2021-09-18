@@ -31,3 +31,6 @@
 
 # Assignment 3.2
 
+* Ran a nmap scan using both udp and tcp. This can be accomplished by using both the `-sU` and `-sT` flags
+* Also ran an nslookup using TCP instead of UDP, which is the default. This can be accomplished by using the `-vc` option in the nslookup command
+* Finally, I captured a DNS zone transfer using Wireshark and discovered that zone transfers use TCP. This makes sense to me as it is quite important that a recipient DNS server receives the information that is sent.
