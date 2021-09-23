@@ -62,3 +62,9 @@ We can then use these credentials to ssh into the server
 * `./cow` will run our exploit and we will be prompted for a password for the new user, once a password is input the code does it's thing.
 * If successful, it will show the new user's username and password. We can then login as that user. `su - firefart`
 * Once logged in we have root access on cupcake with our new user "firefart"
+
+## Reflection
+* A couple of things I would like to look at a little more
+  * Other Nmap scripts that are available for determining if a system is vulnerable to a certain attack
+  * Look into other functionality of hydra. What other services is it good for other than ssh?
+  * Take a closer look at the code for the cow exploit, and research how it actually works
