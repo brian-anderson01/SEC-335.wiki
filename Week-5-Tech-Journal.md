@@ -44,5 +44,17 @@
   * `-p` specifies a single password to use
   * `-t` the number of consecutive tasks running at once
 * After these flags, I input the IP address I want to attack, and the service I am attacking. In this instance, we attacked http-get and ssh.
-* The rest of the flags can be found [here](https://tools.kali.org/password-attacks/hydra) or in the screenshot below.
+* The rest of the flags can be found [here](https://tools.kali.org/password-attacks/hydra) or in the screenshot below:
 ![](https://i.imgur.com/Q7kArj6.png)
+
+## Reflection
+* Are your own passwords guessable?
+  * Every password that I use is non-guessable. My passwords are non-dictionary and random.
+* Are they repeated over multiple systems and services?
+  * I will admit I am guilty of this but only on accounts that aren't that important. On accounts with high security, I use unique passwords.
+* Are they included in lists such as rockyou?
+  * No but some of my old passwords were definitely leaked in a breach at some point and are on a list. There are sign-in attempts on old accounts of mine every now and then but most of those have been changed or the account was deleted.
+* How can you improve your password tradecraft?
+  * Never use the same passwords on multiple sites or logins. No using dictionary passwords, but I don't really do that anyway. Change the password on any remaining old accounts or shut them down.
+* What are you doing right?
+  * I've been using a password manager and just generating very long complex passwords for important logins and pretty much migrating all of my accounts over to unique complicated passwords. All of my important accounts online are already secured like this, and use 2FA when available.
