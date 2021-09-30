@@ -2,11 +2,13 @@
 
 ## Using CEWL to crawl webpages and pick out words automatically
 
-* Basic syntax
-  * `cewl -w wordlist.txt 10.0.5.21/bios/ -d 1
+* The command I used for the lab
+  * `cewl -w wordlist.txt 10.0.5.21/bios/ -d 1`
 
 * `-w` is used to write the results of the crawl to a file, in this instance wordlist.txt
 * `-d` is used for depth. This represents how many links deep the crawl should go. In this instance, we wanted one so it would follow the links into each person's bio which was one link further down.
+ * In between I included the page I wanted to crawl in this case, it was 10.0.5.21/bios/
+
 * There are other options to set minimum length and more. A list of these options can be found below.
 ![](https://i.imgur.com/bybeS4s.png)
 
