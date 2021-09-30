@@ -32,9 +32,17 @@
 
 * `hydra -f -l user.name -P mangled-list.txt 10.0.0.1 http-get`
 
+* To brute force ssh account with the password list I ran
+
+* `hydra -f -l user.name -P mangled-list.txt 10.0.0.1 -t 4 ssh `
+
 * Flag Description
   * `-f` is used to stop the attack if the account is successfully breached. This is nice when attacking a single user, but unnecessary when running a list of users
   * `-l` specifies a single username
   * `-L` specifies a file containing a list of usernames
   * `-P` specifies a file containing a list of potential passwords
   * `-p` specifies a single password to use
+  * `-t` the number of consecutive tasks running at once
+* After these flags, I input the IP address I want to attack, and the service I am attacking. In this instance, we attacked http-get and ssh.
+* The rest of the flags can be found [here](https://tools.kali.org/password-attacks/hydra) or in the screenshot below.
+![](https://i.imgur.com/Q7kArj6.png)
