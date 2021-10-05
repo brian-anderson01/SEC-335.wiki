@@ -11,3 +11,5 @@
 * [Week 4 Tech Journal](https://github.com/brian-anderson01/SEC-335/wiki/Week-4-Tech-Journal)
 
 * [Week 5 Tech Journal](https://github.com/brian-anderson01/SEC-335/wiki/Week-5-Tech-Journal)
+
+* [Week 6 Tech Journal](https://github.com/brian-anderson01/SEC-335/wiki/Week-6-Tech-Journal)
