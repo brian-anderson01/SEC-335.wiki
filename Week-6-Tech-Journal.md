@@ -24,5 +24,36 @@
     * `$2a` and `$2y$` are blowfish
     * `$5$` is SHA-265
     * `$6$` is SHA-512
+    * `$y$` is yescrypt
+* Following the second dollar sign for the hash algorithm comes the password salt. At the end of the password salt will be another dollar sign
+* After the dollar sign at the end of the salt comes the actual hashed password. This goes until the colon, which is the end for the password and the salt.
+* After the password, we get into some general information, these are all separated by colons and are listed in order below
+  * Days since last password change
+  * The minimum number of days required between password changes
+  * The maximum number of days the password is valid
+  * The number of days before password is to expire that user is warned
+  * The number of days after password expires that account is disabled
+  * Number of days since the account expired and the login no longer works
 
-https://www.cyberciti.biz/faq/understanding-etcshadow-file/
+## Using John the Ripper to crack password hashes
+
+* The first thing that needs to be done before actually launching John the Ripper and cracking passwords is using unshadow.
+  * Unshadow combines the passwd file and shadow file to make a file for John the Ripper to use.
+  * We can run this by executing `unshadow passwdcopy.txt shadowcopy.txt > unshadowed.txt`
+    * The passed and shadow files can easily be copied by using cat as I did above and copying the output into a new text file.
+* Now that the passwd and shadow files have been combined we can use John the Ripper to try to crack some of the passwords. You may want to remove some of the users from the list as having a lot of them could end up taking a very long time.
+  * To run John the Ripper with the default settings and word list simply execute `john unshadowed.txt`
+  * If you would like to specify a word list you can execute `john --wordlist=/usr/share/wordlists/rockyou.txt  unshadowed.txt`
+  * While john runs it will output any user's that have been cracked, it will list both the username and the password. 
+  * The cracked passwords can be viewed afterward by executing `john unshadowed.txt --show`
+## Using hashcat to crack password hashes
+* To use hashcat we need to specify the hash type, the attack mode, output file and the input file
+* `hashcat -m 1720 -a 0 -o catcracked.txt unshadowed.txt`
+  * `-m` is used to specify the hash type
+  * `-a` is used to specify the attack mode
+  * `-o` specifies the output file
+  * after these the input file is added
+* To specify a wordlist we can just add it after the input file similar to below 
+  * `hashcat -m 1720 -a 0 -o catcracked.txt unshadowed.txt /usr/share/wordlists/rockyou.txt`
+* The many hash type options, as well as the attack modes, and other flags can be found [here](https://hashcat.net/wiki/doku.php?id=hashcat).
+
