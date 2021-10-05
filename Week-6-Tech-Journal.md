@@ -57,3 +57,8 @@
   * `hashcat -m 1720 -a 0 -o catcracked.txt unshadowed.txt /usr/share/wordlists/rockyou.txt`
 * The many hash type options, as well as the attack modes, and other flags can be found [here](https://hashcat.net/wiki/doku.php?id=hashcat).
 
+# Reflection
+
+The only challenge I really had with the lab was getting Donna's password because it was far down on the rock you list. I ended up using grep and trying passwords that contained donna. This yielded results and got me the password quite quickly. Using smaller more targeted wordlists is certainly not a bad idea especially if you don't want to wait hours or days for results.
+
+This lab has made me realize how important it is to use strong passwords. Even though the passwords were salted I was able to crack 3 passwords in a relatively short amount of time. With a good wordlist and a GPU cluster, I would imagine cracking even decent passwords would be doable with time. This is just another reason why using multiple passwords is important too. If one password gets cracked and you use it for a bunch of services then all of those accounts could be compromised.
