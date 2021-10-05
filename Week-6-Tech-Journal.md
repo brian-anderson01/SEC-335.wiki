@@ -24,3 +24,5 @@
     * `$2a` and `$2y$` are blowfish
     * `$5$` is SHA-265
     * `$6$` is SHA-512
+
+https://www.cyberciti.biz/faq/understanding-etcshadow-file/
