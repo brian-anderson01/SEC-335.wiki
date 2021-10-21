@@ -12,8 +12,7 @@
 
 * Upon connecting to the FTP server, the anonymous login was available, meaning I could log in and access the FTP server and the files.
 * Due to poor configuration this user was available and able to upload files. The FTP also pointed to the folder containing the webserver files.
-* Since I had access to the webserver directory I could upload a PHP file to allow for remote command execution through the website. Below is a screenshot of the code that allows for the remote execution this file can be found on kali at `/usr/share/webshells/php/simple-backdoor.php`
-SCREENSHOT HERE
+* Since I had access to the webserver directory I could upload a PHP file to allow for remote command execution through the website. The code can be found in the PHP file at: `/usr/share/webshells/php/simple-backdoor.php`
 * Files can be uploaded via FTP by running `put filename` while connected to the server
 * With command execution on the server, I was able to dump the /etc/passwd file to see the names of the users on the server.
 * Now with a list of usernames I now just need a password to try to get ssh access to the server.
