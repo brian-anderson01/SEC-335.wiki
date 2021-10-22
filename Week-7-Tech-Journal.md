@@ -41,3 +41,8 @@
 * In the end I used the following command: `hashcat -m 12100 -a 0 -o crackedpass passhash rockyouedited.txt`
   * After about 45 minutes the hashcat finished and successfully got the password.
 * With the admin password handy, I tried sshing into the server as root and was successful due to the sysadmins negligence and multiple uses of the same password.
+
+### Reflection
+* Pippin's system administrator made some crucial mistakes with this system. Such as using the same password for multiple accounts, weak passwords, leaving the anonymous account login available to the FTP server, leaving the localsettings.php file in the default location with no access controls or encryption.
+
+* To remediate the vulnerabilities I would disable the anonymous FTP login, change the user passwords so they are different, move the localsetting.php and perhaps make it only accessible to root (not sure if that would break anything), and change the FTP directory so it isn't pointing right into the webserver's working directory.
