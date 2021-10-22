@@ -3,7 +3,7 @@
 ### Discovering the host and the services
 
 * To start off I didn't know the IP address of the pippin machine
-* To find it I ran an namp on the subnet, `nmap 10.0.5.0/24 -F`
+* To find it I ran an nmap on the subnet, `nmap 10.0.5.0/24 -F`
 * Once I had a list of live hosts I ran a nslookup on them and after a couple of tries, I found pippin.
 * With the IP address I now ran a scan with version detection on with `nmap 10.0.5.25 -sV`
 * The server was running a web server, FTP server and had ssh open
