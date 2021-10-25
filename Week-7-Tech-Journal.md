@@ -38,6 +38,8 @@
 * I used hashcat to crack the password hash that was found on the database. Since the password hash was not like a typical hash I had to edit the hash a bit and use a certain method on hashcat.
 * The hash had to have the fist section taken off, before the sha512, as well as the 64 prior to the hash. Now it can be ingested by hashcat.
 * With the help of [this](https://forum.hashkiller.io/index.php?threads/25-reward-need-help-in-formatting-modifying-mediawiki-pbkdf2-sha512-hashes.32787/) forum I was able to set up hashcat so it would accept the hash and crack it.
+* For a wordlist, I opted to not run through the entire rockyou list as that would have taken far too long. Instead I edited the list to only include passwords that started with a lower case 'p' as I already knew the password started with that from the lab. To do that I ran the following command:
+  * `cat rockyou.txt | sed '/^[p]/!D' > rocknew.txt`
 * In the end I used the following command: `hashcat -m 12100 -a 0 -o crackedpass passhash rockyouedited.txt`
   * After about 45 minutes the hashcat finished and successfully got the password.
 * With the admin password handy, I tried sshing into the server as root and was successful due to the sysadmins negligence and multiple uses of the same password.
