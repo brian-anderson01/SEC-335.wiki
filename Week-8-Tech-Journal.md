@@ -7,3 +7,8 @@
 * Now execute the script from your machine with the following:
   * `weevely http://10.0.10.12/upload/filename.php password`
 * You should now have a shell into the target machine as the apache user. Along with this, the traffic should be encoded and harder to detect.
+
+## Reverse Shells
+
+
+## Reflection
