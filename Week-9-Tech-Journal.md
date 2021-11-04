@@ -21,7 +21,7 @@ Once you are able to successfully inject some SQL and get a response the below i
 * After this I ended up being quite stuck so I went online to see if there were any resources about this particular site.
 * Looking at exploit DB I was able to find some [help](https://www.exploit-db.com/exploits/50398) quickly.
 * Running the following command I was able to dump the admin username and hashed (MD5) password
-  * `https://10.0.5.31/entrance_exam/take_exam.php?id=%27+UNION+SELECT+1,username||%27;%27||password,3,4,5,6,7+FROM+admin_list;`
+  * `https://10.0.5.31/entrance_exam/take_exam.php?id='+UNION+SELECT+1,username||';'||password,3,4,5,6,7+FROM+admin_list;`
 * The take_exam.php page was essential to get a response on the web page.
 * I then cracked the hashed password using md5decrypt.net.
 * Due to poor configuration the same password got me Administrator ssh access to Gloin.
@@ -29,3 +29,4 @@ Once you are able to successfully inject some SQL and get a response the below i
 ## Reflection
 * Getting the SQL injection to work on gloin was the hardest part for me. I was quite stumped on how to get there since it involved using the take_exam.php page and I was unaware that page even existed.
 * The information from exploitdb was very helpful and gave insight into how to inject SQL into the site.
+* To mitigate these vulnerabilities, obviously checking inputs is key. Not displaying errors to the user is helpful, as they will not see the output of information from the database. Finally, the PHP should be edited so it doesn't accept SQL statements from a query. Finally, using multiple passwords is huge, as I had access to the server with the password from the webpage.
