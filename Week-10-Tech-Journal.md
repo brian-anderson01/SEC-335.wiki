@@ -55,3 +55,6 @@
 ![](https://i.imgur.com/eqrFUrF.png)
 ## Clean up
 * I deleted all of the files I ended up creating, I also had a backup of the passwd file so I ran `cat passwd > /etc/passwd` this restored the passwd file to the original state. I then exited the weevely and deleted the weevely script through the phpmyadmin command execution `rm ring.php`
+# Reflection
+* I had quite a bit of trouble with this target when it came to getting the root compromise. I was able to find the PHPMyAdmin vulnerability relatively quickly and discover the passwd file permission misconfiguration. However, actually running a command as the user I made and echoed into the passwd file gave me some trouble, but I was able to figure it out after some googling. I also was not able to get the password for the PHPMyAdmin account with rsmangler as it had to be manually improved to accomplish this.
+* As for vulnerability mitigation, the administrator should firstly change the password for the gandalf user to something that isn't a dictionary word that is also in the bio. Then PHPMyAdmin should be updated so that the service isn't vulnerable to remote command execution. Finally, the admin should change the permissions on the passwd file so that only root has access to the file.
