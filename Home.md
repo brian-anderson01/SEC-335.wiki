@@ -21,3 +21,5 @@
 * [Week 9 Tech Journal](https://github.com/brian-anderson01/SEC-335/wiki/Week-9-Tech-Journal)
 
 * [Week 10 Tech Journal](https://github.com/brian-anderson01/SEC-335/wiki/Week-10-Tech-Journal)
+
+* [Floating Lab Tech Journal](https://github.com/brian-anderson01/SEC-335/wiki/Floating-Lab)
