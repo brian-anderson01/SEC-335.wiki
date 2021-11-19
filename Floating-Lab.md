@@ -137,3 +137,8 @@ AllowedIPs = 10.0.99.1/32, 10.0.5.0/24
 * `sudo wg-quick up wg0`
 * The wireguard connection should be up and running. If so you should have access to the 10.0.5.0 network from kali-lab
 
+# Reflection
+* Staring off, I have used snapshots in VMWare plenty in the past however, I have never made a linked clone and now that I know about it I plan to use these all the time. I've been deploying full-fat VMs when I need another windows machine so that will be very useful
+* Aside from the DHCP setup the VyOS setup wasn't really anything new, just a good refresher from SEC-350. Knowing how to remove the MAC addresses before the snapshot is nice.
+* The CentOS setup was a good refresher, as its been quite a while since I've installed CentOS. I don't think I've ever chosen an option like webserver while installing the OS or installing the developer tools before booting the OS. Again, learning how to remove the MAC address from the machine was useful.
+* Finally, it was nice to learn how to setup wireguard, as Ive never done that before. Learning how to make the keys and then get them on the systems and everything was useful.
